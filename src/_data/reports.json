@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "eyebrow": "New Report",
+      "type": "Report",
+      "title": "Investing Cannabis Profits for Public Good",
+      "authors": "By Faith English, Jeff Wong, Maanasi Marathe, and Rebecca Fix",
+      "date": "December 2026",
+      "summary": "Drawing on a survey of 23 Massachusetts municipalities and interviews with 9 subject-matter experts, this Johns Hopkins study examines how cities and towns actually spend local cannabis tax revenue — and whether it reaches the communities most harmed by prohibition. It offers municipalities and policymakers a roadmap for investing that revenue in public health and equity.",
+      "image": "/img/investing-cannabis-profits-cover.webp",
+      "imageAlt": "Cover of Investing Cannabis Profits for Public Good",
+      "link": "/taxrevenue",
+      "linkText": "Read the report"
+    },
+    {
       "eyebrow": "New Model Policy",
       "type": "Model Policy",
       "title": "Student-First AI Policy",
