@@ -37,22 +37,11 @@
       "linkText": "Read the report"
     },
     {
-      "type": "Report",
-      "title": "The Illusion of Competition",
-      "authors": "By Damian Fagon and Hedy Yang",
-      "date": "May 2026",
-      "summary": "Our new report on the Illinois market maps every active cannabis brand in Illinois to the parent company that controls it, and finds market concentration rising again. That outcome was produced by policy choices: a licensing framework that gave incumbents a multiyear head start, regulators too fragmented to intervene, and a tax structure that hits small producers hardest.",
-      "image": "/img/illusion-of-competition-cover.webp",
-      "imageAlt": "Cover of The Illusion of Competition report",
-      "link": "/illinoismarket",
-      "linkText": "Read the report"
-    },
-    {
       "type": "Research Study",
       "title": "Consumer Perspectives in States with Established Cannabis Markets",
       "authors": "By Faith English and Meredith McGee",
       "date": "July 2026",
-      "summary": "Drawing on 37 in-depth interviews with cannabis consumers across nine states where adult-use cannabis has been legal for at least five years, this study shows how consumers see the benefits and limits of legalization in their communities.",
+      "summary": "Across 37 in-depth interviews with cannabis consumers in nine states where adult-use cannabis has been legal for at least five years, this study captures how consumers see the benefits and limits of legalization in their communities.",
       "image": "/img/consumer-study-cover.webp",
       "imageAlt": "Cover of the consumer research study, “I Like Not Having to Go Behind the Dumpster at a Taco Bell”",
       "link": "/consumerstudy",
