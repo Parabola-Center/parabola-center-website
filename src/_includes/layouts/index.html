@@ -40,6 +40,7 @@ layout: base
       <p class="featured-report-eyebrow">{{featured.eyebrow}}</p>
       <h2>{{featured.title}}</h2>
       <p class="featured-report-authors">{{featured.authors}}</p>
+      {% if featured.lead %}<p class="featured-report-lead">{{featured.lead}}</p>{% endif %}
       <p class="featured-report-summary">{{featured.summary}}</p>
       <a href="{{featured.link}}">
         <button class="btn-1">{{featured.linkText}}</button>
