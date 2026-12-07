@@ -124,6 +124,18 @@
   force = false
 
 [[redirects]]
+  from = "/taxrevenue"
+  to = "/pdf/investing-cannabis-profits-for-public-good.pdf"
+  status = 302
+  force = false
+
+[[redirects]]
+  from = "/taxrevenue/"
+  to = "/pdf/investing-cannabis-profits-for-public-good.pdf"
+  status = 302
+  force = false
+
+[[redirects]]
   from = "/illinoismarket"
   to = "/pdf/The%20Illusion%20of%20Competition.pdf"
   status = 302
